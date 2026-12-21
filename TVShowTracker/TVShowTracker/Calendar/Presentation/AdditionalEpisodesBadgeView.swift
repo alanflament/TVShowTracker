@@ -14,6 +14,8 @@ struct AdditionalEpisodesBadgeView: View {
     var body: some View {
         Text("+\(count)")
             .font(.caption2.weight(.bold))
+            .lineLimit(1)
+            .fixedSize()
             .foregroundStyle(.tint)
             .padding(.horizontal, 7)
             .padding(.vertical, 3)

@@ -27,15 +27,15 @@ struct CalendarEpisodeCardView: View {
     }
 
     var body: some View {
-        HStack(alignment: .center, spacing: 12) {
+        HStack(spacing: 0) {
             MediaPosterView(url: episode.posterURL, kind: episode.candidate.kind, width: 80, height: 120)
+                .padding(.trailing, 12)
 
             VStack(alignment: .leading, spacing: 8) {
                 HStack(spacing: 8) {
                     Text(episode.showTitle)
                         .font(.headline)
                         .lineLimit(2)
-                        .layoutPriority(1)
 
                     if episode.additionalAvailableEpisodeCount > 0 {
                         AdditionalEpisodesBadgeView(count: episode.additionalAvailableEpisodeCount)
